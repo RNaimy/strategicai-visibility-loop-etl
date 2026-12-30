@@ -87,6 +87,10 @@ Richard Naimy developed the Workbench as part of the [StrategicAILeader.com](htt
 
 Richard defined the business questions and evidence requirements, selected the browser architecture and reviewed development milestones. Codex assisted with implementation, analysis, testing and documentation. Richard retains release authority.
 
+## From search findings to business outcomes
+
+Use [AOD Workbench](https://github.com/RNaimy/aod-workbench) to turn a search opportunity into a measurable pilot. Set a target and a quality guardrail, assign an independent reviewer and decide whether the change delivered the intended result.
+
 ## License and branding
 
 The [MIT license](LICENSE) covers the project code. Copyright © 2025 Richard Naimy. Richard reserves the SAL branding, including the approved logo in `web/sal.png`. Third-party fonts, icons and libraries retain their own license terms.
