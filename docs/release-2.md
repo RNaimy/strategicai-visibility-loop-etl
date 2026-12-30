@@ -1,5 +1,9 @@
 # SAL Search Visibility Workbench V2.0.0
 
+[Download the workbench ZIP](https://raw.githubusercontent.com/RNaimy/strategicai-visibility-loop-etl/v2.0.0/releases/v2.0.0/SAL-Workbench-v2.0.0.zip) · [Standalone HTML](https://raw.githubusercontent.com/RNaimy/strategicai-visibility-loop-etl/v2.0.0/releases/v2.0.0/SAL-Search-Visibility-Workbench-v2.0.0.html) · [Samples and templates](https://raw.githubusercontent.com/RNaimy/strategicai-visibility-loop-etl/v2.0.0/releases/v2.0.0/SAL-Samples-v2.0.0.zip) · [Checksums](https://raw.githubusercontent.com/RNaimy/strategicai-visibility-loop-etl/v2.0.0/releases/v2.0.0/SHA256SUMS.txt)
+
+Extract the workbench ZIP or save the standalone link as an HTML file if the browser displays the source.
+
 Use this free, open-source desktop workbench to decide which pages to improve and what to measure. Download **SAL-Search-Visibility-Workbench-v2.0.0.html**, save it locally and open it in a browser that allows local scripts and blob workers. No installation, account, subscription or AI API key is required.
 
 ## What changed since V1
@@ -11,7 +15,7 @@ Use this free, open-source desktop workbench to decide which pages to improve an
 
 ## Files and limits
 
-SAL-Samples-v2.0.0.zip contains six fictional CSVs and six empty templates. SHA256SUMS.txt lists both downloads. Start with June 1 to 28, 2026 and the SummitTrail example. Imported files stay in the tab. Export before closing. AI evidence downloads include entered text and full URLs.
+SAL-Samples-v2.0.0.zip contains six fictional CSVs and six empty templates. SHA256SUMS.txt lists all three downloads. Start with June 1 to 28, 2026 and the SummitTrail example. Imported files stay in the tab. Export before closing. AI evidence downloads include entered text and full URLs.
 
 Desktop SEO imports support up to 10,000 rows and 5 MB per source. Constrained devices use CSV only up to 2,000 rows and 1 MB per SEO source. Column and cell limits also apply. AI evidence imports have separate limits of 5,000 rows and 2 MB per table. Large jobs may pause during processing. See docs/handling.md for limits and recovery steps.
 

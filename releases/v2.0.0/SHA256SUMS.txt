@@ -1,0 +1,3 @@
+b268b2dcae4571202870fd9d3c9ac6d699b004f6fa2671b0ade788828915b673  SAL-Search-Visibility-Workbench-v2.0.0.html
+21517c110b265ecd30ab4a4158c90434cd570350b94977fb7591d365b400efee  SAL-Samples-v2.0.0.zip
+f5376d95619fc45d61aec0b6343a3e8c790cad02d268f8cb2ed3a94ad728789f  SAL-Workbench-v2.0.0.zip

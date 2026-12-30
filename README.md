@@ -2,7 +2,7 @@
 
 **V2.0.0 · Desktop-first · Local processing**
 
-[Download the standalone application](https://github.com/RNaimy/strategicai-visibility-loop-etl/releases/download/v2.0.0/SAL-Search-Visibility-Workbench-v2.0.0.html) · [Fictional data and blank templates](https://github.com/RNaimy/strategicai-visibility-loop-etl/releases/download/v2.0.0/SAL-Samples-v2.0.0.zip) · [Release and checksums](https://github.com/RNaimy/strategicai-visibility-loop-etl/releases/tag/v2.0.0)
+[Download the workbench ZIP](https://raw.githubusercontent.com/RNaimy/strategicai-visibility-loop-etl/v2.0.0/releases/v2.0.0/SAL-Workbench-v2.0.0.zip) · [Standalone HTML](https://raw.githubusercontent.com/RNaimy/strategicai-visibility-loop-etl/v2.0.0/releases/v2.0.0/SAL-Search-Visibility-Workbench-v2.0.0.html) · [Samples and templates](https://raw.githubusercontent.com/RNaimy/strategicai-visibility-loop-etl/v2.0.0/releases/v2.0.0/SAL-Samples-v2.0.0.zip) · [Checksums](https://raw.githubusercontent.com/RNaimy/strategicai-visibility-loop-etl/v2.0.0/releases/v2.0.0/SHA256SUMS.txt) · [Release notes](https://github.com/RNaimy/strategicai-visibility-loop-etl/releases/tag/v2.0.0)
 
 SAL Search Visibility Workbench is a free, open-source, local-first search intelligence workbench for SEO, generative engine optimization (GEO), AI search visibility and digital growth strategy.
 
@@ -23,7 +23,7 @@ The Workbench uses TypeScript and browser-native processing to keep imported dat
 
 ## Get started
 
-Save the HTML file and open it directly in a desktop browser. Start with the built-in demo. No recurring subscription is required. If local scripts are blocked, keep the security policy intact. Firefox and WebKit passed offline file checks on Linux. Managed Chromium passed via loopback only. Native Safari, macOS Chrome, physical mobile devices and VoiceOver remain unverified.
+Extract the ZIP or save the standalone link as an HTML file and open it directly in a desktop browser. Start with the built-in demo. No recurring subscription is required. If local scripts are blocked, keep the security policy intact. Firefox and WebKit passed offline file checks on Linux. Managed Chromium passed via loopback only. Native Safari, macOS Chrome, physical mobile devices and VoiceOver remain unverified.
 
 **Before importing** · Use up to 10,000 data rows and 5 MB per SEO source on desktop. CSV is the preferred review format. For the smaller device profile, use CSV only with up to 2,000 rows and 1 MB per file. Column, cell and workbook limits also apply. AI evidence uses separate templates and limits. Split larger exports into matching URL groups. Rankings apply to each group separately.
 
