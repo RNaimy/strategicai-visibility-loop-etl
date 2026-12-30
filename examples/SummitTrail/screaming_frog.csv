@@ -1,0 +1,47 @@
+Address,Title 1,Status Code,Inlinks,Crawl depth,Indexability,Schema status,Canonical
+https://summittrail.example/shop/lightweight-hiking-boots,Lightweight Hiking Boots,200,2,5,Indexable,,https://summittrail.example/shop/lightweight-hiking-boots
+https://summittrail.example/guides/backpacking-checklist,Backpacking Checklist,200,12,2,Indexable,present,https://summittrail.example/guides/backpacking-checklist
+https://summittrail.example/shop/waterproof-jackets,Waterproof Jackets,200,13,2,Indexable,present,https://summittrail.example/shop/waterproof-jackets
+https://summittrail.example/shop/daypacks,Daypacks,200,14,2,Indexable,,https://summittrail.example/shop/daypacks
+https://summittrail.example/guides/trail-running-shoes,Trail Running Shoes,200,15,2,Indexable,present,https://summittrail.example/guides/trail-running-shoes
+https://summittrail.example/shop/tent-buying-guide,Tent Buying Guide,200,16,2,Indexable,present,https://summittrail.example/shop/tent-buying-guide
+https://summittrail.example/shop/sleeping-bags,Sleeping Bags,200,17,2,Indexable,,https://summittrail.example/shop/sleeping-bags
+https://summittrail.example/guides/camp-kitchens,Camp Kitchens,200,2,5,Indexable,present,https://summittrail.example/guides/camp-kitchens
+https://summittrail.example/shop/hydration-packs,Hydration Packs,200,19,2,Indexable,present,https://summittrail.example/shop/hydration-packs
+https://summittrail.example/shop/avalanche-safety,Avalanche Safety,200,20,2,Indexable,,https://summittrail.example/shop/avalanche-safety
+https://summittrail.example/guides/rain-pants,Rain Pants,200,21,2,Indexable,present,https://summittrail.example/guides/rain-pants
+https://summittrail.example/shop/climbing-gear,Climbing Gear,200,22,2,Indexable,present,https://summittrail.example/shop/climbing-gear
+https://summittrail.example/shop/hiking-socks,Hiking Socks,200,23,2,Indexable,,https://summittrail.example/shop/hiking-socks
+https://summittrail.example/guides/summit-series,Summit Series,200,24,2,Indexable,absent,https://summittrail.example/guides/summit-series
+https://summittrail.example/shop/headlamps,Headlamps,200,2,5,Indexable,present,https://summittrail.example/shop/headlamps
+https://summittrail.example/shop/first-aid-kits,First Aid Kits,200,26,2,Indexable,,https://summittrail.example/shop/first-aid-kits
+https://summittrail.example/guides/base-layers,Base Layers,200,27,2,Indexable,present,https://summittrail.example/guides/base-layers
+https://summittrail.example/shop/alpine-tents,Alpine Tents,404,28,2,Indexable,present,https://summittrail.example/shop/alpine-tents
+https://summittrail.example/shop/down-jackets,Down Jackets,200,29,2,Non-indexable,,https://summittrail.example/shop/down-jackets
+https://summittrail.example/guides/trail-maps,Trail Maps,200,30,2,Indexable,present,https://summittrail.example/guides/trail-maps
+https://summittrail.example/shop/water-filters,Water Filters,200,31,2,Indexable,invalid,https://summittrail.example/shop/water-filters
+https://summittrail.example/shop/hiking-shorts,Hiking Shorts,200,2,5,Indexable,,https://summittrail.example/shop/hiking-shorts
+https://summittrail.example/guides/gloves,Gloves,200,33,2,Indexable,present,https://summittrail.example/guides/gloves
+https://summittrail.example/shop/multi-tools,Multi Tools,200,34,2,Indexable,present,https://summittrail.example/shop/multi-tools
+https://summittrail.example/shop/stoves,Stoves,200,35,2,Indexable,,https://summittrail.example/shop/stoves
+https://summittrail.example/guides/duffel-bags,Duffel Bags,200,36,2,Indexable,present,https://summittrail.example/guides/duffel-bags
+https://summittrail.example/shop/treks,Treks,200,37,2,Indexable,present,https://summittrail.example/shop/treks
+https://summittrail.example/shop/camp-chairs,Camp Chairs,200,38,2,Indexable,,https://summittrail.example/shop/camp-chairs
+https://summittrail.example/guides/fleece,Fleece,200,2,5,Indexable,present,https://summittrail.example/guides/fleece
+https://summittrail.example/shop/hiking-sandals,Hiking Sandals,200,40,2,Indexable,present,https://summittrail.example/shop/hiking-sandals
+https://summittrail.example/shop/trail-nutrition,Trail Nutrition,200,41,2,Indexable,,https://summittrail.example/shop/trail-nutrition
+https://summittrail.example/guides/poles,Poles,200,42,2,Indexable,present,https://summittrail.example/guides/poles
+https://summittrail.example/shop/solar-chargers,Solar Chargers,200,43,2,Indexable,present,https://summittrail.example/shop/solar-chargers
+https://summittrail.example/shop/winter-hiking,Winter Hiking,200,44,2,Indexable,,https://summittrail.example/shop/winter-hiking
+https://summittrail.example/guides/gaiters,Gaiters,200,45,2,Indexable,present,https://summittrail.example/guides/gaiters
+https://summittrail.example/shop/navigation,Navigation,200,2,5,Indexable,present,https://summittrail.example/shop/navigation
+https://summittrail.example/shop/outdoor-watches,Outdoor Watches,200,47,2,Indexable,,https://summittrail.example/shop/outdoor-watches
+https://summittrail.example/guides/ultralight-packs,Ultralight Packs,200,48,2,Indexable,present,https://summittrail.example/guides/ultralight-packs
+https://summittrail.example/shop/kids-boots,Kids Boots,200,49,2,Indexable,present,https://summittrail.example/shop/kids-boots
+https://summittrail.example/shop/helmets,Helmets,200,50,2,Indexable,,https://summittrail.example/shop/helmets
+https://summittrail.example/guides/snowshoes,Snowshoes,200,51,2,Indexable,present,https://summittrail.example/guides/snowshoes
+https://summittrail.example/shop/camp-lighting,Camp Lighting,200,52,2,Indexable,present,https://summittrail.example/shop/camp-lighting
+https://summittrail.example/shop/bivy-sacks,Bivy Sacks,200,2,5,Indexable,,https://summittrail.example/shop/bivy-sacks
+https://summittrail.example/guides/repair-kits,Repair Kits,200,54,2,Indexable,present,https://summittrail.example/guides/repair-kits
+https://summittrail.example/shop/gift-cards,Gift Cards,200,55,2,Indexable,present,https://summittrail.example/shop/gift-cards
+https://summittrail.example/shop/shipping,Shipping,200,56,2,Indexable,,https://summittrail.example/shop/shipping

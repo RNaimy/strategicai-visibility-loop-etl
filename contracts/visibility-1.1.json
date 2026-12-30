@@ -1,0 +1,243 @@
+{
+  "version": "1.1",
+  "fields": {
+    "screaming_frog": [
+      "status_code",
+      "title",
+      "meta_description",
+      "click_depth",
+      "inlinks",
+      "word_count",
+      "schema_types",
+      "schema_status",
+      "canonical",
+      "indexability",
+      "h1"
+    ],
+    "gsc": [
+      "clicks",
+      "impressions",
+      "position",
+      "ctr"
+    ],
+    "ga4": [
+      "sessions",
+      "engaged_sessions",
+      "conversions",
+      "key_events",
+      "revenue",
+      "users",
+      "total_users",
+      "active_users",
+      "avg_engagement_time",
+      "avg_session_duration",
+      "engagement_per_session",
+      "engagement_rate"
+    ]
+  },
+  "aliases": {
+    "url": [
+      "Address",
+      "Top pages",
+      "Page",
+      "Page URL",
+      "pageLocation",
+      "Landing page",
+      "Landing page + query string",
+      "Page path",
+      "Page path + query string",
+      "Page path and query string",
+      "Landing page and query string",
+      "Page path and screen class"
+    ],
+    "title": [
+      "Title 1",
+      "Page title"
+    ],
+    "meta_description": [
+      "Meta Description 1",
+      "Description"
+    ],
+    "status_code": [
+      "HTTP status"
+    ],
+    "click_depth": [
+      "Crawl depth",
+      "Depth"
+    ],
+    "inlinks": [
+      "Inbound links"
+    ],
+    "canonical": [
+      "Canonical Link Element 1",
+      "Canonical URL"
+    ],
+    "schema_types": [
+      "Structured data",
+      "Schema"
+    ],
+    "h1": [
+      "H1-1"
+    ],
+    "position": [
+      "Avg position",
+      "Average position"
+    ],
+    "clicks": [
+      "Total clicks"
+    ],
+    "impressions": [
+      "Total impressions"
+    ],
+    "avg_engagement_time": [
+      "Average engagement time"
+    ],
+    "avg_session_duration": [
+      "Average session duration"
+    ],
+    "engagement_per_session": [
+      "Average engagement time per session"
+    ],
+    "revenue": [
+      "Total revenue"
+    ]
+  },
+  "page": [
+    "url",
+    "membership",
+    "screaming_frog_present",
+    "screaming_frog_rows",
+    "screaming_frog_conflict",
+    "gsc_present",
+    "gsc_rows",
+    "gsc_conflict",
+    "ga4_present",
+    "ga4_rows",
+    "ga4_conflict",
+    "canonical_state",
+    "status_code",
+    "title",
+    "meta_description",
+    "click_depth",
+    "inlinks",
+    "word_count",
+    "schema_types",
+    "schema_status",
+    "canonical",
+    "indexability",
+    "h1",
+    "status_code_state",
+    "inlinks_state",
+    "word_count_state",
+    "click_depth_state",
+    "clicks_state",
+    "clicks",
+    "impressions_state",
+    "impressions",
+    "position_state",
+    "position",
+    "reported_ctr",
+    "reported_ctr_state",
+    "ctr",
+    "ctr_state",
+    "position_weight",
+    "ctr_conflict",
+    "sessions_state",
+    "sessions",
+    "engaged_sessions_state",
+    "engaged_sessions",
+    "conversions_state",
+    "conversions",
+    "key_events_state",
+    "key_events",
+    "revenue_state",
+    "revenue",
+    "users_state",
+    "users",
+    "total_users_state",
+    "total_users",
+    "active_users_state",
+    "active_users",
+    "avg_engagement_time_state",
+    "avg_engagement_time",
+    "avg_session_duration_state",
+    "avg_session_duration",
+    "engagement_per_session_state",
+    "engagement_per_session",
+    "reported_engagement_rate",
+    "reported_engagement_rate_state",
+    "engagement_rate",
+    "engagement_rate_state",
+    "gsc_period",
+    "ga4_period",
+    "period_alignment",
+    "currency",
+    "ga4_dimension",
+    "expected_ctr",
+    "estimated_incremental_clicks",
+    "missed_clicks",
+    "priority_score",
+    "priority_rank",
+    "business_relevance",
+    "benchmark",
+    "margin",
+    "confidence",
+    "score_reason",
+    "ctr_pct",
+    "engagement_rate_pct",
+    "click_share"
+  ],
+  "record": [
+    "source",
+    "record",
+    "raw_url",
+    "url",
+    "disposition",
+    "reason",
+    "membership",
+    "canonical",
+    "canonical_state"
+  ],
+  "defaults": {
+    "scoring": {
+      "enable": true,
+      "allow_custom_data": false,
+      "benchmark": "Illustrative V1 assumptions, uncalibrated",
+      "min_impressions": 5,
+      "min_position": 1,
+      "max_position": 20,
+      "margin": 0.002,
+      "relevance": {},
+      "curve": {
+        "1": 0.3,
+        "2": 0.2,
+        "3": 0.15,
+        "4-5": 0.095,
+        "6-7": 0.06,
+        "8-9": 0.04,
+        "10-12": 0.03,
+        "13-15": 0.02,
+        "16-20": 0.015,
+        "21-30": 0.01,
+        "31-50": 0.006
+      }
+    },
+    "periods": {
+      "gsc": null,
+      "ga4": null
+    },
+    "site": {
+      "base_url": null,
+      "strip_trailing_slash": false,
+      "strip_tracking": true,
+      "force_https": false
+    },
+    "aggregation": {
+      "gsc_disjoint": false,
+      "ga4_disjoint": false,
+      "currency": null
+    }
+  },
+  "absoluteTolerance": 1e-08,
+  "relativeTolerance": 1e-12
+}

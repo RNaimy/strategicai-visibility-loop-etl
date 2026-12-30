@@ -1,0 +1,29 @@
+{
+  "name": "sal-visibility",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "verify": "npm run build && npm test && ../.venv/bin/python tests/reference.py | node tests/parity.mjs",
+    "browser": "../.venv/bin/python tests/book.py && node tests/browser.mjs",
+    "geo": "node tests/geo-browser.mjs && ../.venv/bin/python tests/geo-reference.py",
+    "perf": "node tests/perf.mjs",
+    "format": "prettier --check src/*.ts src/*.css tests/*.mjs build.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "fflate": "^0.8.4",
+    "lucide": "^1.97.0",
+    "papaparse": "^5.7.2",
+    "read-excel-file": "^9.3.33"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "prettier": "^3.10.3",
+    "axe-core": "^4.14.1",
+    "playwright": "^1.66.1",
+    "esbuild": "^0.28.2",
+    "@types/papaparse": "^5.5.3"
+  }
+}

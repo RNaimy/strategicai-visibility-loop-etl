@@ -1,0 +1,24 @@
+{
+ "version":"1.1",
+ "cases":[
+ {"name":"decimal and relevance","gsc":[["/a","1","100","2.8","1%"]],"want":{"estimated_incremental_clicks":14.8,"priority_score":29.6,"ctr":0.01}},
+ {"name":"zero","gsc":[["/a","0","100","3","0%"]],"want":{"ctr":0,"clicks_state":"observed","missed_clicks":14.8}},
+ {"name":"missing","gsc":[["/a","","100","3",""]],"want":{"ctr":null,"clicks_state":"missing","missed_clicks":null}},
+ {"name":"invalid","gsc":[["/a","-1","2","0",""]],"want":{"position":null,"clicks_state":"invalid"}},
+ {"name":"contradiction","gsc":[["/a","1","100","2","28%"]],"want":{"ctr_conflict":true,"missed_clicks":null}},
+ {"name":"partial","gsc":[["/a","1","100","4",""],["/a","1","100","",""]],"want":{"position":4,"position_weight":100,"position_state":"partial","missed_clicks":null}},
+ {"name":"bad counts","gsc":[["/a","2","1","4",""]],"want":{"ctr_state":"invalid"}},
+ {"name":"boundary","gsc":[["/a","0","5","20",""]],"want":{"missed_clicks":0.065}},
+ {"name":"outside","gsc":[["/a","1","500","20.01",""]],"want":{"missed_clicks":null}},
+ {"name":"duplicate","gsc":[["/a","1","5","3",""],["/a","1","5","3",""]],"want":{"clicks_state":"conflict"}},
+ {"name":"overlap","ga4":[["/a","1","1","5","10","1"],["/a","3","1","5","30","2"]],"want":{"sessions":4,"users":null,"engagement_per_session":25,"engagement_rate":0.5,"key_events":3}},
+ {"name":"identity","screaming_frog":[["/a","200","/b","absent"]],"want":{"schema_status":"absent","score_reason":"review page identity"}},
+ {"name":"incomplete","gsc":[["/b?utm_source=ref#top","0","5","5",""],["bad","0","3","5",""],["/q","1"]],"want":{"gsc_present":false,"ctr_state":"source_absent"}},
+ {"name":"weighted","gsc":[["/a","1","100","4",""],["/a","3","300","8",""]],"want":{"position":7,"ctr":0.01}},
+ {"name":"zero impressions","gsc":[["/a","0","0","4",""]],"want":{"position":null,"ctr":null}},
+ {"name":"collision","screaming_frog":[["/a","200","",""],["/a#title","404","",""]],"want":{"screaming_frog_conflict":true,"schema_status":"not_evaluated"}},
+ {"name":"zero sessions","ga4":[["/a","0","1","0","","0"]],"want":{"engagement_rate":null,"engagement_rate_state":"invalid"}},
+ {"name":"GA4 revenue partitions","revenue_case":true,"currency":"USD","ga4":[["/a","50","30","42","10","2","120.25"],["/a","150","75","80","30","3","-20"]],"want":{"revenue":100.25,"key_events":5,"engagement_rate":0.525,"users":null,"engagement_per_session":25}},
+ {"name":"withhold mixed revenue","revenue_case":true,"ga4":[["/a","100","50","40","20","0","100"],["/a","200","75","80","30","3","20"]],"want":{"revenue":null,"key_events":3}}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "version":"1.0",
+ "priority":[
+  {"input":[0,0,1,1,null,0],"expected":10},
+  {"input":[200,0,1,1,0,0],"expected":70},
+  {"input":[0,3,2,0.5,90,2],"expected":26.25},
+  {"input":[30,0,1,1,180,1],"expected":20},
+  {"input":[0,2,1,0,365,3],"expected":4.5},
+  {"input":[12,0,2,0.5,180,1,{"effort":2,"evidence":0,"traffic":0.5,"severity":0,"freshness":2}],"expected":8}
+ ],
+ "business":[
+  {"input":[100,60,0,true,null],"expected":[0,0.6]},
+  {"input":[100,60,150,true,0.3],"expected":[150,null]},
+  {"input":[80,40,null,true,0.5],"expected":[null,0.5]},
+  {"input":[0,0,3,true,null],"expected":[null,null]},
+  {"input":[100,101,2,true,null],"expected":[2,null]},
+  {"input":[100,60,1,false,0.6],"expected":[null,null]},
+  {"input":[null,null,0,true,null],"expected":[null,null]}
+ ]
+}

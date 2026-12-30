@@ -1,0 +1,9 @@
+url,entity,organization,extractability,references,freshness,topical_context,evidence
+"https://summittrail.example/shop/lightweight-hiking-boots","pass","pass","pass","","unsupported","pass","Fictional page inspection 1"
+"https://summittrail.example/guides/backpacking-checklist","pass","pass","issue","","unsupported","pass","Fictional page inspection 2"
+"https://summittrail.example/shop/waterproof-jackets","pass","issue","pass","","unsupported","pass","Fictional page inspection 3"
+"https://summittrail.example/shop/daypacks","issue","pass","pass","","issue","pass","Fictional page inspection 4"
+"https://summittrail.example/guides/trail-running-shoes","pass","pass","pass","","unsupported","pass","Fictional page inspection 5"
+"https://summittrail.example/shop/tent-buying-guide","pass","pass","pass","issue","unsupported","pass","Fictional page inspection 6"
+"https://summittrail.example/shop/sleeping-bags","pass","pass","pass","","unsupported","issue","Fictional page inspection 7"
+"https://summittrail.example/guides/camp-kitchens","pass","pass","pass","","unsupported","pass","Fictional page inspection 8"

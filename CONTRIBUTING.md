@@ -39,7 +39,7 @@ We love contributions from the community! This project is designed to help digit
 
 - **Run checks**:
   ```bash
-  make clean && make setup && make run
+  make setup && make check
   ```
 
 - **Commit & push**:
@@ -69,7 +69,7 @@ Before submitting, make sure:
 Follow these simple guidelines:
 - Use **PEP8** conventions.
 - Keep functions small and modular.
-- Prefer **pandas** transformations over loops.
+- Keep metric rules deterministic and independent of file readers.
 - Add docstrings with purpose, inputs, and outputs.
 - Use `print()` sparingly — prefer `logging.info()` for traceable debug info.
 

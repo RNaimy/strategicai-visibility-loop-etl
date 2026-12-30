@@ -88,3 +88,16 @@ coverage.xml
 *.tar
 *.gz
 .publish_checklist.md
+
+# Keep local projects and alternate exports private
+imports/
+*.csv
+!data_demo/*_export.csv
+*.yml
+!.github/workflows/*.yml
+web/node_modules/
+web/dist/
+web/test-output/
+!web/package*.json
+!web/tsconfig.json
+!contracts/*.json

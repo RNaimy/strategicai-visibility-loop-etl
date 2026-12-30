@@ -1,30 +1,15 @@
-# Makefile for StrategicAI Visibility Loop ETL (Public Demo)
-# Usage:
-#   make setup        → Create .venv and install dependencies
-#   make run          → Run the ETL merge script inside .venv
-#   make clean        → Remove generated files
-#   make freeze       → Export current dependencies to requirements.txt
-
-.PHONY: setup run clean freeze
-
+.PHONY: setup run test check clean
 PYTHON = .venv/bin/python
-PIP = .venv/bin/pip
-
 setup:
-	@echo "Creating virtual environment and installing dependencies..."
 	python3 -m venv .venv
-	$(PIP) install --upgrade pip
-	$(PIP) install -r requirements.txt
-	@echo "Setup complete. Virtual environment ready."
-
+	$(PYTHON) -m pip install --upgrade pip
+	$(PYTHON) -m pip install --require-hashes -r requirements-lock.txt
+	$(PYTHON) -m pip check
 run:
-	@echo "Running ETL merge to generate merged/merged_visibility.csv..."
 	$(PYTHON) etl_merge.py
-
+test:
+	$(PYTHON) -m unittest discover -v
+check: test run
+	$(PYTHON) tests/verify_demo.py
 clean:
-	@echo "Cleaning output files..."
-	rm -rf __pycache__ merged/*.csv
-
-freeze:
-	@echo "Exporting dependencies to requirements.txt..."
-	$(PIP) freeze > requirements.txt
+	@echo "Keep private exports safe. Archive the configured output directory manually."

@@ -20,7 +20,7 @@ We take security seriously. If you discover a vulnerability or data exposure ris
 You can expect an acknowledgment within **48 hours**, and a resolution timeline within **7 days** depending on severity.
 
 ## Data & Access Integrity
-This project processes analytics data and public visibility metrics only. It does **not** handle user credentials, PII, or private API keys.
+Treat every import, configuration, manifest and report as sensitive. URLs, titles and query values may include personal information or credentials. Remove them before processing. See docs/quickstart.md for the local handling boundaries.
 
 Sensitive configuration files (e.g., API tokens, credentials, or private endpoints) should always be stored in:
 - Environment variables (`.env`)
