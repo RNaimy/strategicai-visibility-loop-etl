@@ -21,6 +21,20 @@ The Workbench uses TypeScript and browser-native processing to keep imported dat
 - Compare historical AI observations and referral outcomes across compatible reporting periods.
 - Export executive reports, validation results, page-level data and prioritized growth plans.
 
+## Practical use cases
+
+| Question | Workflow |
+| --- | --- |
+| Which pages have the greatest organic search opportunity? | Combine Google Search Console and Screaming Frog data; investigate CTR gaps, ranking opportunities and technical SEO evidence. |
+| How do I measure AI search visibility and generative engine optimization (GEO)? | Record or import sampled AI answers, track citations and brand mentions, inspect prompt coverage and compare observations. |
+| How do I analyze AI referral traffic in GA4? | Import GA4 exports, classify recorded referral sources and review available engagement, key events and revenue. |
+| How do I combine SEO and business intelligence without sending data to an external service? | Use the browser-based local workflow to reconcile URLs and validate imported records; export a prioritized action plan. |
+| How do I automate SEO data integration with Python? | Use the original [Python ETL pipeline](docs/quickstart.md) to process local crawl, Search Console and GA4 files. |
+
+Start with the [five-minute fictional example](docs/walkthrough.md) to see the evidence behind recommendations. The tool measures supplied observations; it does not perform live AI citation monitoring or guarantee search rankings.
+
+Discover the [Strategic AI Leader free tools portfolio](https://www.strategicaileader.com/tools/).
+
 ## Get started
 
 Extract the ZIP or save the standalone link as an HTML file and open it directly in a desktop browser. Start with the built-in demo. No recurring subscription is required. If local scripts are blocked, keep the security policy intact. Firefox and WebKit passed offline file checks on Linux. Managed Chromium passed via loopback only. Native Safari, macOS Chrome, physical mobile devices and VoiceOver remain unverified.
